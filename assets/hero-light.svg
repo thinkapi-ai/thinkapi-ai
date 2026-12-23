@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="ThinkAPI — Think bigger. One platform for leading AI models">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8faff"/>
+      <stop offset="55%" stop-color="#f3f6fd"/>
+      <stop offset="100%" stop-color="#edf2fc"/>
+    </linearGradient>
+    <radialGradient id="hub-glow-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#315cf5" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#315cf5" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#315cf5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hub-tile-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#436eff"/>
+      <stop offset="100%" stop-color="#274fe6"/>
+    </linearGradient>
+    <linearGradient id="line-left-light" gradientUnits="userSpaceOnUse" x1="698" y1="0" x2="813" y2="0">
+      <stop offset="0%" stop-color="#315cf5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#315cf5" stop-opacity="0.70"/>
+    </linearGradient>
+    <linearGradient id="line-right-light" gradientUnits="userSpaceOnUse" x1="897" y1="0" x2="1012" y2="0">
+      <stop offset="0%" stop-color="#315cf5" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#315cf5" stop-opacity="0.22"/>
+    </linearGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e3a8a" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow-light" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#315cf5" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#bg-light)" stroke="#d8e2f5" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="336" rx="19" fill="url(#grid-light)"/>
+
+  <!-- Hub ambient glow -->
+  <circle cx="855" cy="170" r="200" fill="url(#hub-glow-light)"/>
+
+  <!-- Brand header badge -->
+  <g transform="translate(68, 44)">
+    <rect x="0" y="0" width="212" height="34" rx="17" fill="#ffffff" stroke="#d8e2f5" stroke-width="1"/>
+    <g transform="translate(13, 8)">
+      <rect x="0" y="0" width="4" height="12" rx="1" fill="#315cf5"/>
+      <rect x="6" y="6.5" width="5.5" height="3.2" rx="1" fill="#315cf5"/>
+      <rect x="13.5" y="4.5" width="4" height="12" rx="1" fill="#315cf5"/>
+    </g>
+    <text x="41" y="22" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.2">ThinkAPI</text>
+    <text x="115" y="21.5" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13">·</text>
+    <text x="129" y="22" fill="#315cf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">thinkapi.ai</text>
+  </g>
+
+  <!-- Main hero typography -->
+  <text x="68" y="156" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2">Think bigger.</text>
+  <text x="70" y="198" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">One platform for leading AI models</text>
+  <text x="70" y="228" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400">一个平台，连接主流 AI 模型 · 统一管理密钥与用量，费用透明可查</text>
+
+  <!-- Feature chips -->
+  <g transform="translate(68, 264)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">
+    <rect x="0" y="0" width="188" height="30" rx="15" fill="#ffffff" stroke="#d8e2f5" stroke-width="1"/>
+    <circle cx="16" cy="15" r="3.5" fill="#315cf5"/>
+    <text x="28" y="19.5" fill="#334155">OpenAI / Claude / Gemini</text>
+
+    <rect x="198" y="0" width="146" height="30" rx="15" fill="#ffffff" stroke="#d8e2f5" stroke-width="1"/>
+    <circle cx="214" cy="15" r="3.5" fill="#10b981"/>
+    <text x="226" y="19.5" fill="#334155">Transparent Billing</text>
+
+    <rect x="354" y="0" width="130" height="30" rx="15" fill="#ffffff" stroke="#d8e2f5" stroke-width="1"/>
+    <circle cx="370" cy="15" r="3.5" fill="#0ea5e9"/>
+    <text x="382" y="19.5" fill="#334155">Live 24h Status</text>
+  </g>
+
+  <!-- Gateway signal curves -->
+  <g fill="none" stroke-width="1.6">
+    <path d="M 698 84 C 756 84, 764 152, 813 162" stroke="url(#line-left-light)"/>
+    <path d="M 698 170 C 745 170, 772 170, 811 170" stroke="url(#line-left-light)"/>
+    <path d="M 698 256 C 756 256, 764 188, 813 178" stroke="url(#line-left-light)"/>
+    <path d="M 897 162 C 946 152, 954 84, 1012 84" stroke="url(#line-right-light)"/>
+    <path d="M 899 170 C 938 170, 965 170, 1012 170" stroke="url(#line-right-light)"/>
+    <path d="M 897 178 C 946 188, 954 256, 1012 256" stroke="url(#line-right-light)"/>
+  </g>
+
+  <!-- Signal particles -->
+  <g fill="#315cf5">
+    <circle cx="758.9" cy="119.25" r="2.6" opacity="0.7"/>
+    <circle cx="754.5" cy="170" r="2.4" opacity="0.6"/>
+    <circle cx="758.9" cy="220.75" r="2.6" opacity="0.7"/>
+    <circle cx="951.1" cy="119.25" r="2.6" opacity="0.7"/>
+    <circle cx="955.5" cy="170" r="2.4" opacity="0.6"/>
+    <circle cx="951.1" cy="220.75" r="2.6" opacity="0.7"/>
+  </g>
+
+  <!-- Left provider nodes -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">
+    <rect x="572" y="64" width="126" height="40" rx="12" fill="#ffffff" stroke="#d5dff2" stroke-width="1.2"/>
+    <circle cx="594" cy="84" r="5" fill="#10a37f"/>
+    <text x="610" y="89" fill="#0f172a">OpenAI</text>
+
+    <rect x="572" y="150" width="126" height="40" rx="12" fill="#ffffff" stroke="#d5dff2" stroke-width="1.2"/>
+    <circle cx="594" cy="170" r="5" fill="#d97757"/>
+    <text x="610" y="175" fill="#0f172a">Claude</text>
+
+    <rect x="572" y="236" width="126" height="40" rx="12" fill="#ffffff" stroke="#d5dff2" stroke-width="1.2"/>
+    <circle cx="594" cy="256" r="5" fill="#3b82f6"/>
+    <text x="610" y="261" fill="#0f172a">Gemini</text>
+  </g>
+
+  <!-- Right provider nodes -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">
+    <rect x="1012" y="64" width="132" height="40" rx="12" fill="#ffffff" stroke="#d5dff2" stroke-width="1.2"/>
+    <circle cx="1034" cy="84" r="5" fill="#3b5bff"/>
+    <text x="1050" y="89" fill="#0f172a">DeepSeek</text>
+
+    <rect x="1012" y="150" width="132" height="40" rx="12" fill="#ffffff" stroke="#d5dff2" stroke-width="1.2"/>
+    <circle cx="1034" cy="170" r="5" fill="#7c3aed"/>
+    <text x="1050" y="175" fill="#0f172a">xAI · GLM</text>
+
+    <rect x="1012" y="236" width="132" height="40" rx="12" fill="#ffffff" stroke="#d5dff2" stroke-width="1.2"/>
+    <circle cx="1034" cy="256" r="5" fill="#0284c7"/>
+    <text x="1050" y="261" fill="#0f172a">Kimi</text>
+  </g>
+
+  <!-- Center ThinkAPI Hub Tile -->
+  <g transform="translate(855, 170) rotate(-6)">
+    <rect x="-42" y="-42" width="84" height="84" rx="20" fill="url(#hub-tile-light)" filter="url(#shadow-light)"/>
+    <g fill="#ffffff">
+      <rect x="-22" y="-22" width="11" height="33" rx="2.5"/>
+      <rect x="-6.5" y="-2.5" width="13" height="8.5" rx="2.5"/>
+      <rect x="11" y="-11" width="11" height="33" rx="2.5"/>
+    </g>
+  </g>
+</svg>
