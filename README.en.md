@@ -97,6 +97,16 @@ Runnable templates in [`./examples/`](./examples/):
 
 ---
 
+## Open-Source Tools & Starters
+
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| **[`thinkapi-cli`](https://github.com/thinkapi-ai/thinkapi-cli)** | Zero-dependency CLI for balance (`/v1/usage`), model listing, latency benchmarks, multi-protocol checks, and `doctor` diagnostics | Python 3.9+ (stdlib) |
+| **[`claude-code-codex-setup`](https://github.com/thinkapi-ai/claude-code-codex-setup)** | Non-destructive setup scripts & templates for Claude Code, Codex, CC Switch, TRAE, Qoder, and WorkBuddy | Bash · JSON · TOML |
+| **[`ai-api-sdk-examples`](https://github.com/thinkapi-ai/ai-api-sdk-examples)** | Multi-language SDK starters for OpenAI Responses/Chat streaming, Anthropic Messages, Native Gemini, and retry/`X-Request-Id` tracing | Python · TypeScript · Go · curl |
+
+---
+
 ## Developer Tools & IDE Integrations
 
 | Client / Tool | Environments | Official Guide |

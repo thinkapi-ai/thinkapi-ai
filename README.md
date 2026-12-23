@@ -132,6 +132,16 @@ curl -sS -i "$THINKAPI_API_ROOT/v1/responses" \
 
 ---
 
+## 开源工具与生态仓库
+
+| 仓库 | 定位与核心能力 | 技术栈 |
+| :--- | :--- | :--- |
+| **[`thinkapi-cli`](https://github.com/thinkapi-ai/thinkapi-cli)** | 零依赖命令行诊断工具：查余额（`/v1/usage`）、列模型（`/v1/models`）、测延迟、验证三大协议与 `doctor` 本地体检 | Python 3.9+（标准库） |
+| **[`claude-code-codex-setup`](https://github.com/thinkapi-ai/claude-code-codex-setup)** | Claude Code / OpenAI Codex / CC Switch / TRAE / Qoder / WorkBuddy 安全配置脚本与模板（自动备份、无损合并、Base URL 纠错） | Bash · JSON · TOML |
+| **[`ai-api-sdk-examples`](https://github.com/thinkapi-ai/ai-api-sdk-examples)** | 多语言生产接入示例：OpenAI Responses/Chat 流式、Anthropic Messages、Gemini 原生、`X-Request-Id` 追踪与重试 | Python · TypeScript · Go · curl |
+
+---
+
 ## 免费 AI 学习中心（无需登录）
 
 如果你刚接触 AI 编程或大模型 API，欢迎免费浏览 **[ThinkAPI 学习中心](https://thinkapi.ai/zh/learn)**（**6 门互动课程 · 46 节内容**，无需注册登录即可学习）：
