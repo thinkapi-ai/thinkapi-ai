@@ -26,6 +26,7 @@
   <p>
     <a href="./README.md">简体中文</a> · <strong>English</strong> ·
     <a href="https://thinkapi.ai/en">Website</a> ·
+    <a href="https://thinkapi.ai/thinkspire">ThinkSpire Studio</a> ·
     <a href="https://thinkapi.ai/app">Console</a> ·
     <a href="./docs/claude-code-setup.md">Claude Code Guide</a> ·
     <a href="./docs/codex-and-ide-setup.md">Codex / IDE Guide</a>
@@ -97,10 +98,22 @@ Runnable templates in [`./examples/`](./examples/):
 
 ---
 
+## ThinkSpire · AI Creative Image Studio
+
+**[ThinkSpire](https://thinkapi.ai/thinkspire)** ([`thinkapi-ai/Thinkspire`](https://github.com/thinkapi-ai/Thinkspire)) is ThinkAPI's built-in **AI Creative Image Studio**, connected directly to your ThinkAPI account balance, service-group pricing, and free image generation course:
+
+- **Three Studio Modes**: Text-to-Image, Multi-Reference Image-to-Image, and **HTML5 Mask Inpainting** (with automatic instruction-based local edit fallback for non-mask models)
+- **Iterative Flows & Visual Diffing**: Track `V1 / V2 / V3…` branches, compare side-by-side or with an interactive before/after slider, and export the exact gateway **API JSON** payload
+- **Prompt Assist & `[Variable]` Recipes**: AI Enhance, EN/ZH Translate, Reverse-Describe, style chips, parameterized recipes, and dual-purpose key isolation
+- **Launch**: [Gallery](https://thinkapi.ai/thinkspire) · [Studio](https://thinkapi.ai/thinkspire/studio) · [Recipes](https://thinkapi.ai/thinkspire/recipes) · [Free Image Course](https://thinkapi.ai/en/learn/image-generation)
+
+---
+
 ## Open-Source Tools & Starters
 
 | Repository | Description | Stack |
 | :--- | :--- | :--- |
+| **[`Thinkspire`](https://github.com/thinkapi-ai/Thinkspire)** | **ThinkAPI Creative Image Studio**: Text/Ref/Mask image studio overview, `[variable]` prompt recipes, and OpenAI & Gemini image API examples | Web Studio · Python · curl |
 | **[`thinkapi-cli`](https://github.com/thinkapi-ai/thinkapi-cli)** | Zero-dependency CLI for balance (`/v1/usage`), model listing, latency benchmarks, multi-protocol checks, and `doctor` diagnostics | Python 3.9+ (stdlib) |
 | **[`claude-code-codex-setup`](https://github.com/thinkapi-ai/claude-code-codex-setup)** | Non-destructive setup scripts & templates for Claude Code, Codex, CC Switch, TRAE, Qoder, and WorkBuddy | Bash · JSON · TOML |
 | **[`ai-api-sdk-examples`](https://github.com/thinkapi-ai/ai-api-sdk-examples)** | Multi-language SDK starters for OpenAI Responses/Chat streaming, Anthropic Messages, Native Gemini, and retry/`X-Request-Id` tracing | Python · TypeScript · Go · curl |

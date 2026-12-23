@@ -26,6 +26,7 @@
   <p>
     <strong>简体中文</strong> · <a href="./README.en.md">English</a> ·
     <a href="https://thinkapi.ai/zh">官网首页</a> ·
+    <a href="https://thinkapi.ai/thinkspire">ThinkSpire 生图工坊</a> ·
     <a href="https://thinkapi.ai/app">控制台</a> ·
     <a href="./docs/claude-code-setup.md">Claude Code 中转教程</a> ·
     <a href="./docs/codex-and-ide-setup.md">Codex / IDE 接入指南</a>
@@ -132,10 +133,22 @@ curl -sS -i "$THINKAPI_API_ROOT/v1/responses" \
 
 ---
 
+## ThinkSpire · AI 创意生图工坊
+
+**[ThinkSpire](https://thinkapi.ai/thinkspire)**（仓库：[`thinkapi-ai/Thinkspire`](https://github.com/thinkapi-ai/Thinkspire)）是 ThinkAPI 全新上线的 **AI 创意生图与图像编辑工坊**，与 ThinkAPI 账号余额、服务分组定价和免费生图教程深度打通：
+
+- **三大创作模式**：文生图、多参考图生图、**HTML5 蒙版局部重绘**（不支持蒙版的模型自动切换为指令局部重绘）
+- **创作流版本对比**：按 `V1 / V2 / V3…` 管理迭代分支，支持单图、并排对比与滑块对比，一键标星/定稿并导出同款 **API JSON**
+- **AI 提示词辅助与 `[变量]` 配方**：支持 AI 帮改、中英互译、以图反推、风格芯片与结构化配方模板，生图与提示词辅助密钥独立隔离
+- **直达体验**：[灵感画廊](https://thinkapi.ai/thinkspire) · [创作画布](https://thinkapi.ai/thinkspire/studio) · [提示词配方](https://thinkapi.ai/thinkspire/recipes) · [免费 AI 生图教程](https://thinkapi.ai/zh/learn/image-generation)
+
+---
+
 ## 开源工具与生态仓库
 
 | 仓库 | 定位与核心能力 | 技术栈 |
 | :--- | :--- | :--- |
+| **[`Thinkspire`](https://github.com/thinkapi-ai/Thinkspire)** | **ThinkAPI 创意生图工坊**：文生图 / 图生图 / 蒙版重绘 / 版本对比 / `[变量]` 配方介绍，以及 OpenAI & Gemini 生图 API 示例 | Web Studio · Python · curl |
 | **[`thinkapi-cli`](https://github.com/thinkapi-ai/thinkapi-cli)** | 零依赖命令行诊断工具：查余额（`/v1/usage`）、列模型（`/v1/models`）、测延迟、验证三大协议与 `doctor` 本地体检 | Python 3.9+（标准库） |
 | **[`claude-code-codex-setup`](https://github.com/thinkapi-ai/claude-code-codex-setup)** | Claude Code / OpenAI Codex / CC Switch / TRAE / Qoder / WorkBuddy 安全配置脚本与模板（自动备份、无损合并、Base URL 纠错） | Bash · JSON · TOML |
 | **[`ai-api-sdk-examples`](https://github.com/thinkapi-ai/ai-api-sdk-examples)** | 多语言生产接入示例：OpenAI Responses/Chat 流式、Anthropic Messages、Gemini 原生、`X-Request-Id` 追踪与重试 | Python · TypeScript · Go · curl |
