@@ -13,11 +13,12 @@
   <h3>One Platform for Leading AI Models · Unified AI API Gateway</h3>
   <p>
     Access <strong>Claude</strong> · <strong>OpenAI (GPT)</strong> · <strong>Gemini</strong> · <strong>DeepSeek</strong> · <strong>xAI</strong> · <strong>GLM</strong> · <strong>Kimi</strong><br />
-    First-class guides for <strong>Claude Code</strong> · <strong>OpenAI Codex</strong> · <strong>CC Switch</strong> · <strong>TRAE</strong> · <strong>Qoder</strong> · <strong>WorkBuddy</strong>
+    First-class guides for <strong>Claude Code</strong> · <strong>OpenAI Codex</strong> · <strong>CC Switch</strong> · <strong>OpenClaw</strong> · <strong>OpenCode</strong> · <strong>Cursor</strong> · <strong>Cline</strong> · <strong>TRAE</strong> · <strong>Qoder</strong> · <strong>WorkBuddy</strong>
   </p>
 
   <p>
     <a href="https://thinkapi.ai/auth/register"><img src="https://img.shields.io/badge/Get%20Started-Register-315cf5?style=for-the-badge" alt="Get Started" /></a>
+    <a href="https://thinkapi.ai/en/pricing"><img src="https://img.shields.io/badge/Pricing-Public%20Catalog-6366f1?style=for-the-badge" alt="Models & Pricing" /></a>
     <a href="https://thinkapi.ai/en/docs"><img src="https://img.shields.io/badge/Docs-API%20Reference-1e293b?style=for-the-badge" alt="Docs" /></a>
     <a href="https://thinkapi.ai/en/status"><img src="https://img.shields.io/badge/Status-24h%20Live%20Health-10b981?style=for-the-badge" alt="Service Status" /></a>
     <a href="https://thinkapi.ai/en/learn"><img src="https://img.shields.io/badge/Learn-6%20Free%20Courses-0ea5e9?style=for-the-badge" alt="Learning Center" /></a>
@@ -26,10 +27,11 @@
   <p>
     <a href="./README.md">简体中文</a> · <strong>English</strong> ·
     <a href="https://thinkapi.ai/en">Website</a> ·
+    <a href="https://thinkapi.ai/en/pricing">Models &amp; Pricing</a> ·
+    <a href="https://thinkapi.ai/en/guides">Client Guides</a> ·
     <a href="https://thinkapi.ai/thinkspire">ThinkSpire Studio</a> ·
-    <a href="https://thinkapi.ai/app">Console</a> ·
-    <a href="./docs/claude-code-setup.md">Claude Code Guide</a> ·
-    <a href="./docs/codex-and-ide-setup.md">Codex / IDE Guide</a>
+    <a href="https://thinkapi.ai/en/partners">Partners</a> ·
+    <a href="https://thinkapi.ai/llms.txt">llms.txt</a>
   </p>
 </div>
 
@@ -130,6 +132,11 @@ Runnable templates in [`./examples/`](./examples/):
 | **WorkBuddy** | Native client & OpenAI-compatible setup | [WorkBuddy Guide](https://thinkapi.ai/en/docs/workbuddy) |
 | **TRAE / TRAE CN** | AI IDE custom provider configuration | [TRAE Guide](https://thinkapi.ai/en/docs/trae) |
 | **Qoder** | AI coding IDE integration | [Qoder Guide](https://thinkapi.ai/en/docs/qoder) |
+| **OpenClaw / OpenCode** | Multi-protocol terminal coding agents | [OpenClaw](https://thinkapi.ai/en/guides/openclaw) · [OpenCode](https://thinkapi.ai/en/guides/opencode) |
+| **Cursor / Cline / Roo Code** | IDE custom Base URL & Prompt Caching | [Cursor](https://thinkapi.ai/en/guides/cursor) · [Cline / Roo Code](https://thinkapi.ai/en/guides/cline) |
+| **Gemini CLI / Cherry Studio** | Gemini CLI & multi-model desktop client | [Gemini CLI](https://thinkapi.ai/en/guides/gemini-cli) · [Cherry Studio](https://thinkapi.ai/en/guides/cherry-studio) |
+
+> Troubleshooting & SDKs: [Claude Code 401/403/404/429 & Cache Checklist](https://thinkapi.ai/en/guides/claude-code-429-401-troubleshooting) · [Python / TypeScript SDK Examples](https://thinkapi.ai/en/guides/python-typescript-sdk) · [AI Coding Agents Solution](https://thinkapi.ai/en/solutions/coding-agents)
 
 ---
 
@@ -144,9 +151,10 @@ Explore **[thinkapi.ai/en/learn](https://thinkapi.ai/en/learn)** — **6 interac
 
 | Resource | Link |
 | :--- | :--- |
-| **Documentation** | [Quick Start](https://thinkapi.ai/en/docs/quick-start) · [Authentication](https://thinkapi.ai/en/docs/authentication) · [Endpoints](https://thinkapi.ai/en/docs/endpoints) · [Billing](https://thinkapi.ai/en/docs/billing) · [Troubleshooting](https://thinkapi.ai/en/docs/troubleshooting) |
-| **Solutions** | [Claude API](https://thinkapi.ai/en/solutions/claude-api) · [GPT API](https://thinkapi.ai/en/solutions/gpt-api) · [API Billing & Pricing](https://thinkapi.ai/en/solutions/api-billing) |
-| **Service Status** | [thinkapi.ai/en/status](https://thinkapi.ai/en/status) |
+| **Pricing & Catalog** | [Public Models & Pricing](https://thinkapi.ai/en/pricing) (no sign-in required) · [Service Status](https://thinkapi.ai/en/status) |
+| **Documentation** | [Quick Start](https://thinkapi.ai/en/docs/quick-start) · [Authentication](https://thinkapi.ai/en/docs/authentication) · [Endpoints](https://thinkapi.ai/en/docs/endpoints) · [Integration Guides](https://thinkapi.ai/en/guides) · [Billing](https://thinkapi.ai/en/docs/billing) · [Troubleshooting](https://thinkapi.ai/en/docs/troubleshooting) |
+| **Solutions** | [Claude API](https://thinkapi.ai/en/solutions/claude-api) · [GPT API](https://thinkapi.ai/en/solutions/gpt-api) · [Gemini API](https://thinkapi.ai/en/solutions/gemini-api) · [AI Coding Agents](https://thinkapi.ai/en/solutions/coding-agents) · [DeepSeek / GLM / Kimi](https://thinkapi.ai/en/solutions/domestic-models) · [Image API](https://thinkapi.ai/en/solutions/image-api) · [API Billing](https://thinkapi.ai/en/solutions/api-billing) |
+| **Ecosystem & GEO** | [Partners & Referrals](https://thinkapi.ai/en/partners) · [`llms.txt`](https://thinkapi.ai/llms.txt) · [`llms-full.txt`](https://thinkapi.ai/llms-full.txt) · [`sitemap.xml`](https://thinkapi.ai/sitemap.xml) |
 | **Support & Community** | [Contact Page](https://thinkapi.ai/en/contact) · [Submit Ticket](https://thinkapi.ai/app/tickets?new=1) · Email: [support@thinkapi.ai](mailto:support@thinkapi.ai) · WeChat: `_OnlyAppleCanDo` · QQ Group: `1121735697` |
 
 <div align="center">

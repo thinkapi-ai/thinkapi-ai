@@ -27,6 +27,10 @@
 - **TRAE / TRAE CN**（自定义模型接口配置）：[查看官方 TRAE 教程](https://thinkapi.ai/zh/docs/trae)
 - **Qoder**（AI 编程 IDE 接入）：[查看官方 Qoder 教程](https://thinkapi.ai/zh/docs/qoder)
 - **WorkBuddy**（原生客户端 / OpenAI 兼容配置）：[查看官方 WorkBuddy 教程](https://thinkapi.ai/zh/docs/workbuddy)
+- **OpenClaw / OpenCode**（多协议终端编码 Agent）：[OpenClaw 指南](https://thinkapi.ai/zh/guides/openclaw) · [OpenCode 指南](https://thinkapi.ai/zh/guides/opencode)
+- **Cursor / Cline / Roo Code**（IDE 自定义 Base URL 与 Prompt Caching）：[Cursor 指南](https://thinkapi.ai/zh/guides/cursor) · [Cline / Roo Code 指南](https://thinkapi.ai/zh/guides/cline)
+- **Gemini CLI / Cherry Studio**（Gemini 终端与多模型桌面客户端）：[Gemini CLI 指南](https://thinkapi.ai/zh/guides/gemini-cli) · [Cherry Studio 指南](https://thinkapi.ai/zh/guides/cherry-studio)
+- **公开模型与价格 / 统一编程方案**：[公开模型目录与价格](https://thinkapi.ai/zh/pricing) · [AI 编程工具统一接入方案](https://thinkapi.ai/zh/solutions/coding-agents)
 
 ---
 

@@ -46,8 +46,8 @@
    curl -sS -H "Authorization: Bearer $THINKAPI_API_KEY" "$THINKAPI_API_ROOT/v1/usage"
    curl -sS -H "Authorization: Bearer $THINKAPI_API_KEY" "$THINKAPI_API_ROOT/v1/models"
    ```
-2. **查看实时服务状态**：[https://thinkapi.ai/zh/status](https://thinkapi.ai/zh/status)
-3. **单笔调用排查与费用核对**：每次请求均返回 `X-Request-Id`，可在 [ThinkAPI 工作台](https://thinkapi.ai/app) 按请求 ID 查看输入/输出/缓存 Token 明细，或查阅 [故障排查文档](https://thinkapi.ai/zh/docs/troubleshooting)。
+2. **查看实时服务状态与公开价格**：[24h 服务状态](https://thinkapi.ai/zh/status) · [公开模型目录与价格](https://thinkapi.ai/zh/pricing)
+3. **单笔调用排查与常见报错**：每次请求均返回 `X-Request-Id`，可在 [ThinkAPI 工作台](https://thinkapi.ai/app) 按请求 ID 查看输入/输出/缓存 Token 明细；常见 401/403/404/429 与缓存失效见 [Claude Code 报错排障清单](https://thinkapi.ai/zh/guides/claude-code-429-401-troubleshooting) 与 [故障排查文档](https://thinkapi.ai/zh/docs/troubleshooting)。
 
 ---
 

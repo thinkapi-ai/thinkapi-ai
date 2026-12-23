@@ -13,11 +13,12 @@
   <h3>一个平台，连接主流 AI 模型 · 稳定透明的 AI 大模型 API 中转站</h3>
   <p>
     支持 <strong>Claude</strong> / <strong>GPT (OpenAI)</strong> / <strong>Gemini</strong> / <strong>DeepSeek</strong> / <strong>xAI</strong> / <strong>GLM</strong> / <strong>Kimi</strong><br />
-    原生适配 <strong>Claude Code</strong> · <strong>OpenAI Codex</strong> · <strong>CC Switch</strong> · <strong>TRAE</strong> · <strong>Qoder</strong> · <strong>WorkBuddy</strong>
+    原生适配 <strong>Claude Code</strong> · <strong>OpenAI Codex</strong> · <strong>CC Switch</strong> · <strong>OpenClaw</strong> · <strong>OpenCode</strong> · <strong>Cursor</strong> · <strong>Cline</strong> · <strong>TRAE</strong> · <strong>Qoder</strong> · <strong>WorkBuddy</strong>
   </p>
 
   <p>
     <a href="https://thinkapi.ai/auth/register"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Get%20Started-315cf5?style=for-the-badge" alt="立即注册 ThinkAPI" /></a>
+    <a href="https://thinkapi.ai/zh/pricing"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E4%B8%8E%E4%BB%B7%E6%A0%BC-Public%20Pricing-6366f1?style=for-the-badge" alt="公开模型与价格" /></a>
     <a href="https://thinkapi.ai/zh/docs"><img src="https://img.shields.io/badge/%E6%8E%A5%E5%85%A5%E6%96%87%E6%A1%A3-Docs-1e293b?style=for-the-badge" alt="接入文档" /></a>
     <a href="https://thinkapi.ai/zh/status"><img src="https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1%E7%8A%B6%E6%80%81-24h%20Live-10b981?style=for-the-badge" alt="24h 服务状态" /></a>
     <a href="https://thinkapi.ai/zh/learn"><img src="https://img.shields.io/badge/%E5%85%8D%E8%B4%B9%E8%AF%BE%E7%A8%8B-AI%20Learn-0ea5e9?style=for-the-badge" alt="免费 AI 课程" /></a>
@@ -26,10 +27,11 @@
   <p>
     <strong>简体中文</strong> · <a href="./README.en.md">English</a> ·
     <a href="https://thinkapi.ai/zh">官网首页</a> ·
+    <a href="https://thinkapi.ai/zh/pricing">公开价格表</a> ·
+    <a href="https://thinkapi.ai/zh/guides">客户端接入指南</a> ·
     <a href="https://thinkapi.ai/thinkspire">ThinkSpire 生图工坊</a> ·
-    <a href="https://thinkapi.ai/app">控制台</a> ·
-    <a href="./docs/claude-code-setup.md">Claude Code 中转教程</a> ·
-    <a href="./docs/codex-and-ide-setup.md">Codex / IDE 接入指南</a>
+    <a href="https://thinkapi.ai/zh/partners">合作返利</a> ·
+    <a href="https://thinkapi.ai/llms.txt">llms.txt</a>
   </p>
 </div>
 
@@ -59,7 +61,7 @@
 
 ## 支持的大模型与接口协议
 
-ThinkAPI 通过**服务分组**组织模型接入（公开状态页包含 `Claude Max/Ultra`、`Claude For Coding`、`Claude For WorkBuddy`、`GPT Pro`、`GPT Business`、`GPT Team`、`OpenAI API`、`Gemini Ultra`、`DeepSeek`、`GLM`、`Kimi` 等多个分组，登录后可在 [模型目录与价格](https://thinkapi.ai/app/models) 查看完整实时模型列表）：
+ThinkAPI 通过**服务分组**组织模型接入（公开状态页包含 `Claude Max/Ultra`、`Claude For Coding`、`Claude For WorkBuddy`、`GPT Pro`、`GPT Business`、`GPT Team`、`OpenAI API`、`Gemini Ultra`、`DeepSeek`、`GLM`、`Kimi` 等多个分组，无需登录即可浏览 **[公开模型目录与价格](https://thinkapi.ai/zh/pricing)**）：
 
 | 模型提供商 | 支持协议 | 认证请求头 | 核心接口端点 |
 | :--- | :--- | :--- | :--- |
@@ -84,6 +86,11 @@ ThinkAPI 通过**服务分组**组织模型接入（公开状态页包含 `Claud
 | **TRAE / TRAE CN** | AI IDE 自定义 OpenAI 兼容模型接入 | [Codex / IDE 速查](./docs/codex-and-ide-setup.md) | [官网教程](https://thinkapi.ai/zh/docs/trae) |
 | **Qoder** | AI 编程 IDE 自定义接口接入 | [Codex / IDE 速查](./docs/codex-and-ide-setup.md) | [官网教程](https://thinkapi.ai/zh/docs/qoder) |
 | **WorkBuddy** | 原生客户端与 OpenAI 兼容配置 | [Codex / IDE 速查](./docs/codex-and-ide-setup.md) | [官网教程](https://thinkapi.ai/zh/docs/workbuddy) |
+| **OpenClaw / OpenCode** | 多协议终端编码 Agent 配置与避坑 | [客户端接入指南](https://thinkapi.ai/zh/guides) | [OpenClaw](https://thinkapi.ai/zh/guides/openclaw) · [OpenCode](https://thinkapi.ai/zh/guides/opencode) |
+| **Cursor / Cline / Roo Code** | IDE 自定义 Base URL 与 Prompt Caching | [客户端接入指南](https://thinkapi.ai/zh/guides) | [Cursor](https://thinkapi.ai/zh/guides/cursor) · [Cline / Roo Code](https://thinkapi.ai/zh/guides/cline) |
+| **Gemini CLI / Cherry Studio** | Gemini 终端与多模型桌面客户端 | [客户端接入指南](https://thinkapi.ai/zh/guides) | [Gemini CLI](https://thinkapi.ai/zh/guides/gemini-cli) · [Cherry Studio](https://thinkapi.ai/zh/guides/cherry-studio) |
+
+> 常见报错排查：[Claude Code 401 / 403 / 404 / 429 与缓存失效排查清单](https://thinkapi.ai/zh/guides/claude-code-429-401-troubleshooting) · [Python / TypeScript SDK 示例](https://thinkapi.ai/zh/guides/python-typescript-sdk) · [AI 编程工具统一接入方案](https://thinkapi.ai/zh/solutions/coding-agents)
 
 ---
 
@@ -175,7 +182,7 @@ curl -sS -i "$THINKAPI_API_ROOT/v1/responses" \
 <details>
 <summary><strong>2. 如何查看具体模型清单与实时价格？</strong></summary>
 
-实时模型清单与分组倍率会随上游更新，登录 [ThinkAPI 工作台 → 模型与价格](https://thinkapi.ai/app/models) 或调用免费的 `GET /v1/models` 接口即可查看当前密钥可用模型。关于计费规则、缓存读写 Token 与倍率说明，请查看 [API 计费与成本指南](https://thinkapi.ai/zh/solutions/api-billing) 与 [计费文档](https://thinkapi.ai/zh/docs/billing)。
+无需登录即可直接访问 **[公开模型目录与价格](https://thinkapi.ai/zh/pricing)** 查阅公共服务分组支持的模型、兼容协议、上下文窗口、输入/输出与 Prompt Caching 缓存读取单价；登录后也可在 [工作台 → 模型与价格](https://thinkapi.ai/app/models) 查看专属分组，或调用免费的 `GET /v1/models` 接口查询当前密钥可用模型。详情见 [API 计费与成本指南](https://thinkapi.ai/zh/solutions/api-billing) 与 [计费文档](https://thinkapi.ai/zh/docs/billing)。
 </details>
 
 <details>
@@ -196,10 +203,11 @@ curl -sS -i "$THINKAPI_API_ROOT/v1/responses" \
 
 | 资源 | 链接 / 联系方式 |
 | :--- | :--- |
-| **官网与注册** | [thinkapi.ai](https://thinkapi.ai/zh) · [立即注册](https://thinkapi.ai/auth/register) · [登录工作台](https://thinkapi.ai/app) |
-| **官方文档** | [快速开始](https://thinkapi.ai/zh/docs/quick-start) · [认证与地址](https://thinkapi.ai/zh/docs/authentication) · [接口端点](https://thinkapi.ai/zh/docs/endpoints) · [客户端接入](https://thinkapi.ai/zh/docs/clients) · [计费说明](https://thinkapi.ai/zh/docs/billing) · [故障排查](https://thinkapi.ai/zh/docs/troubleshooting) |
-| **专题方案** | [Claude API 方案](https://thinkapi.ai/zh/solutions/claude-api) · [GPT API 方案](https://thinkapi.ai/zh/solutions/gpt-api) · [API 计费指南](https://thinkapi.ai/zh/solutions/api-billing) |
-| **实时状态 & 学习** | [24h 服务状态监控](https://thinkapi.ai/zh/status) · [免费 AI 学习中心](https://thinkapi.ai/zh/learn) |
+| **官网与价格** | [thinkapi.ai](https://thinkapi.ai/zh) · [公开模型与价格](https://thinkapi.ai/zh/pricing) · [立即注册](https://thinkapi.ai/auth/register) · [登录工作台](https://thinkapi.ai/app) |
+| **官方文档** | [快速开始](https://thinkapi.ai/zh/docs/quick-start) · [认证与地址](https://thinkapi.ai/zh/docs/authentication) · [接口端点](https://thinkapi.ai/zh/docs/endpoints) · [客户端接入](https://thinkapi.ai/zh/docs/clients) · [扩展客户端与 SDK 指南](https://thinkapi.ai/zh/guides) · [计费说明](https://thinkapi.ai/zh/docs/billing) · [故障排查](https://thinkapi.ai/zh/docs/troubleshooting) |
+| **专题方案** | [Claude API](https://thinkapi.ai/zh/solutions/claude-api) · [GPT API](https://thinkapi.ai/zh/solutions/gpt-api) · [Gemini API](https://thinkapi.ai/zh/solutions/gemini-api) · [AI 编程工具接入](https://thinkapi.ai/zh/solutions/coding-agents) · [DeepSeek / GLM / Kimi](https://thinkapi.ai/zh/solutions/domestic-models) · [AI 生图 API](https://thinkapi.ai/zh/solutions/image-api) · [API 计费指南](https://thinkapi.ai/zh/solutions/api-billing) |
+| **实时状态 & 学习** | [24h 服务状态监控](https://thinkapi.ai/zh/status) · [免费 AI 学习中心](https://thinkapi.ai/zh/learn) · [邀请返利与创作者合作](https://thinkapi.ai/zh/partners) |
+| **AI 机读索引（GEO）** | [`llms.txt`](https://thinkapi.ai/llms.txt) · [`llms-full.txt`](https://thinkapi.ai/llms-full.txt) · [`sitemap.xml`](https://thinkapi.ai/sitemap.xml)（全部文档与指南均提供同名 `.md` 端点） |
 | **联系与社群** | [联系我们](https://thinkapi.ai/zh/contact) · [提交工单](https://thinkapi.ai/app/tickets?new=1) · 邮箱：[support@thinkapi.ai](mailto:support@thinkapi.ai) · 微信：`_OnlyAppleCanDo` · QQ 交流群：`1121735697` |
 
 <div align="center">
